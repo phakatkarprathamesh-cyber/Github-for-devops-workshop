@@ -1,0 +1,15 @@
+ git add testing1.py 
+ git status
+ clear
+ git commit -m "added testing files"
+ git status
+ git commit -m "added testing1 file"
+ git config --global user.name "Prathamesh" && git config --global user.email phakatkarprathamesh@gmail.com
+ git status
+ git commit -m "added testing1 file"
+ rm testing.py
+ ls
+ git restore testing.py
+ clear
+ history
+ git add .
