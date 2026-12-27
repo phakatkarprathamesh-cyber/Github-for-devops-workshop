@@ -13,3 +13,6 @@
  clear
  history
  git add .
+git remote set-url origin https://<token>github.com/phakatkarprathamesh-cyber/Github-for-devops-workshop.git
+
+this is some new changes
