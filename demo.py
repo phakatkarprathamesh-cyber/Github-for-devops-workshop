@@ -1,9 +1,7 @@
 def my_function():
 
     a = 5
-    return a + password
+    return a 
 
 
-my_function()
-
-password = 123
+my_function() 
